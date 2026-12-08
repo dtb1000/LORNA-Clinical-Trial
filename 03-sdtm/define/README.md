@@ -1,6 +1,6 @@
 # SDTM define.xml
 
-This folder holds the define.xml for the 14 SDTM domains, written to **Define-XML v2.1** with Pinnacle 21 Community.
+This folder holds the define.xml for the 14 SDTM domains, written to **Define-XML v2.1** with Pinnacle 21 Community, and the Clinical Study Data Reviewer's Guide.
 
 | File | Content |
 |---|---|
@@ -8,6 +8,7 @@ This folder holds the define.xml for the 14 SDTM domains, written to **Define-XM
 | [`define2-1-0.xsl`](define2-1-0.xsl) | Stylesheet. Keep it next to define.xml so that the file opens as a readable page in a browser |
 | [`acrf.pdf`](acrf.pdf) | Copy of the annotated CRF ([`docs/LORNA-aCRF.pdf`](../../docs/LORNA-aCRF.pdf)). define.xml links each collected variable to its page here, so the file must sit in the same folder |
 | [`LORNA-SDTM-define-spec.xlsx`](LORNA-SDTM-define-spec.xlsx) | The Excel specification define.xml is generated from. Edit this, not the XML |
+| [`LORNA-SDTM-cSDRG.pdf`](LORNA-SDTM-cSDRG.pdf) | Clinical Study Data Reviewer's Guide: trial design, subject domains, CRF fields not submitted and the explanation of every validation message |
 
 To view define.xml, open it in a browser. Some browsers block local stylesheets; if the page is blank, open it in Firefox or serve the folder with a local web server.
 
